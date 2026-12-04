@@ -4,7 +4,7 @@ This repository is devoted to exploring the usage of generative AI models in hea
 
 # Introduction
 
-Generative AI has made significant strides in healthcare, with models capable of creating artificial medical images and tabular data, discovering potential drug compounds, EHR, and simulated clinical scenarios. This repository aims to be a collaborative platform for exploring these technologies, discussing their impact on healthcare, and handling their challenges.
+Generative AI has rapidly advanced the healthcare sector, enabling the generation of synthetic medical images and tabular datasets, the identification of promising drug candidates, applications involving electronic health records (EHRs), and the simulation of clinical scenarios. This repository provides a collaborative space for exploring these emerging technologies, examining their potential impact on healthcare, and addressing the challenges and limitations associated with their adoption.
 
 # Applications in Healthcare
 Generative AI models have multiple applications in healthcare, including:
